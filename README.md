@@ -1,14 +1,14 @@
 # 👋 Hi, I'm Pablo Díaz
 
-BI / Data Analyst with experience in SQL, Power BI, and Python.
-I focus on turning raw data into insights that support business decisions.
+Data Engineer with strong analytics and BI background.
+I build ETL pipelines, analytics-ready datasets, and dashboards that support business and operational decision-making.
 
 ### 🧠 What I do
-- Analyze and model data using SQL and Python
-- Build Power BI dashboards (DAX, Power Query)
-- Automate recurring reports
+- Design and build ETL pipelines and analytics-ready datasets
+- Transform and model data using SQL and Python
+- Develop Power BI dashboards for business consumption (DAX, Power Query)
+- Automate reporting and data delivery processes
 - Work with cloud data platforms (Azure & AWS)
-
 ### 🛠 Tech Stack
 - **Languages:** SQL, Python
 - **BI:** Power BI, Tableau
