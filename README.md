@@ -1,16 +1,22 @@
-## Hi there 👋
+# 👋 Hi, I'm Pablo Díaz
 
-<!--
-**PABLO8520/PABLO8520** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BI / Data Analyst with experience in SQL, Power BI, and Python.
+I focus on turning raw data into insights that support business decisions.
 
-Here are some ideas to get you started:
+### 🧠 What I do
+- Analyze and model data using SQL and Python
+- Build Power BI dashboards (DAX, Power Query)
+- Automate recurring reports
+- Work with cloud data platforms (Azure & AWS)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+- **Languages:** SQL, Python
+- **BI:** Power BI, Tableau
+- **Data:** Databricks, PySpark, SSIS
+- **Cloud:** Azure, AWS
+- **Other:** Git, Linux, Power Automate
+
+### 📊 Portfolio Projects
+🚧 Portfolio projects in progress (SQL, Python, Power BI)
+
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/pablo-d-44967318a/)
